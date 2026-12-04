@@ -4,7 +4,7 @@
 
 ## Projektowa baza wiedzy — Codex Knowledge
 
-[ai-knowledge-base](https://github.com/KrzysztofOle/ai-knowledge-base) jest docelowym repozytorium kodu i dokumentacji projektowej Codex Knowledge; [CURRENT_WORK.md](https://github.com/KrzysztofOle/ai-knowledge-base/blob/main/CURRENT_WORK.md) opisuje stan migracji (SPLIT-04A PARTIAL, 2026-12-03). Dotychczasowe źródło operacyjne pozostaje w ai-project-templates do kwalifikowanego SPLIT-05A. Nie zmieniaj konfiguracji MCP, routingu, pakietu `codex_knowledge`, bindingów, identyfikatorów magazynów ani grantów na podstawie zmiany odnośnika. CTM może wskazywać projekt KB jako odrębne repozytorium, ale odnośnik nie nadaje uprawnień do zadań, zapisu ani zmiany lokalnej konfiguracji.
+[ai-knowledge-base](https://github.com/KrzysztofOle/ai-knowledge-base) jest docelowym repozytorium kodu i dokumentacji projektowej Codex Knowledge; [CURRENT_WORK.md](https://github.com/KrzysztofOle/ai-knowledge-base/blob/main/CURRENT_WORK.md) opisuje stan migracji. Centralny Core/MCP jest wdrożony na T630 w syntetycznym LAB z nowego repo (37b9638, LIVE PASS 2026-12-04). ai-project-templates zachowuje centralne szablony i historyczny kod; odrębny pilot NiceGUI i pozostałe lokalne instalacje nie są objęte tym przełączeniem. Real store NO-GO. Nie zmieniaj konfiguracji MCP, routingu, pakietu `codex_knowledge`, bindingów, identyfikatorów magazynów ani grantów na podstawie zmiany odnośnika. CTM może wskazywać projekt KB jako odrębne repozytorium, ale odnośnik nie nadaje uprawnień do zadań, zapisu ani zmiany lokalnej konfiguracji.
 
 ## Priorytet
 
